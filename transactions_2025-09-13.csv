@@ -1,0 +1,5 @@
+transaction_id,customer_id,product_id,amount,timestamp,channel
+T001,C001,P001,120.50,2025-09-01 10:05:23,online
+T002,C002,P003,75.00,2025-09-01 12:14:11,store
+T003,C001,P002,220.00,2025-09-02 09:45:02,online
+T004,C003,P001,45.00,2025-09-02 18:20:45,store

@@ -1,0 +1,4 @@
+customer_id,name,email,phone,signup_date,loyalty_tier
+C001,Amit Verma,amit@example.com,9876543210,2022-05-10,Gold
+C002,Neha Sharma,neha@example.com,9876543211,2023-01-15,Silver
+C003,Raj Patel,raj@example.com,9876543212,2021-07-20,Platinum
